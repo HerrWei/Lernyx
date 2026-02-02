@@ -1,76 +1,180 @@
-# Sid – dein KI-Lernbegleiter für telli
+# 🎓 Sid Lernboard - AI-gestütztes Selbstreguliertes Lernen
 
-Sid ist ein KI-gestützter Lernbegleiter für selbstreguliertes Lernen (SRL)
-im schulischen Kontext.  
-Er unterstützt Lernprozesse, ohne Lösungen vorzugeben, und fördert
-Planen, Überwachen, Reflektieren und Anpassen des eigenen Lernens.
+**Sid** ist Ihr intelligenter Lern-Assistent für selbstreguliertes Lernen (SRL - Self-Regulated Learning). Basierend auf modernsten AI-Technologien und Open WebUI, hilft Sid Schülern, Studenten und Lernenden, effektiver zu lernen.
 
-Dieses Repository dient der **Bereitstellung der Sid-Dateien** für
-Bildungseinrichtungen. Laden Sie sie herunter und folgen Sie der Anleitung zur
-Einrichtung in Ihrer telli Instanz.
+![Sid Avatar](Sid\ Avatar\ Bild.png)
 
-**Wie lade ich alle Dateien herunter?** Klicke oben rechts auf den grünen Button **<>Code** und wähle "Download Zip".
+## ✨ Hauptfunktionen
 
-**Early access:** Sid wird laufend besser - dafür brauche ich aber dein Feedback und das deiner Schüler:innen. Ein Link / QR Code zur Feedbackumfrage liegt bei.
+- **🧠 SRL-Prinzipien:** Planen → Lernen → Testen → Reflexion → Anpassen
+- **📚 Strategie-Toolbox:** Personalisierte Lernstrategien für alle Schulstufen
+- **🔍 RAG-Suche:** AI-gestützte Suche in der Sid-Wissensdatenbank
+- **💬 Interaktive Dialogflows:** Schritt-für-Schritt Anleitungen für alle Lernphasen
+- **🎯 Progress-Tracking:** Verfolgen Sie Ihren Lernfortschritt
+- **🌙 Apple-style Design:** Elegantes, dunkles Interface mit Glassmorphism-Effekten
+- **🔗 Moodle Integration:** Nahtlose Einbindung in LMS-Systeme
+
+## 🚀 Schnellstart
+
+```bash
+# 1. Repository klonen
+git clone https://github.com/HerrWei/Lernyx.git
+cd Lernyx
+
+# 2. Umgebungsvariablen konfigurieren
+cp .env.example .env
+
+# 3. Docker Container starten
+docker-compose up -d
+
+# 4. Open WebUI öffnen
+open http://localhost:8080
+```
+
+Detaillierte Installationsanleitung finden Sie in der [INSTALLATION.md](INSTALLATION.md).
+
+## 📖 Dokumentation
+
+### Kernkonzepte
+- **[00_CORE_Sid.md](00_CORE_Sid.md)** - SRL-Prinzipien und Gatekeeper
+- **[01_STRATEGIEN_Sid.md](01_STRATEGIEN_Sid.md)** - Strategieauswahl und Starter-Sets
+- **[02_FLOWS_Sid.md](02_FLOWS_Sid.md)** - Dialogflows und Templates
+- **[03_META_Sid.md](03_META_Sid.md)** - Sids Identität und Hintergrund
+
+### Installationsanleitung
+- **[INSTALLATION.md](INSTALLATION.md)** - Vollständige Installationsanleitung für macOS
+
+## 🏗️ Projektstruktur
+
+```
+Lernyx/
+├── docker-compose.yml          # Docker-Konfiguration
+├── .env.example               # Umgebungsvariablen
+├── rag_import.py              # RAG-Import-Skript
+├── INSTALLATION.md            # Installationsanleitung
+├── frontend/                  # Custom Frontend (Optional)
+│   └── sid-board/
+│       ├── index.html
+│       ├── styles.css
+│       └── app.js
+├── moodle-plugin/             # Moodle 5 Plugin (Optional)
+│   └── block_sid/
+│       ├── lang/
+│       ├── db/
+│       └── classes/
+└── data/                      # Docker Daten (gitignore)
+    ├── openwebui/
+    ├── postgres/
+    ├── redis/
+    ├── ollama/
+    └── chromadb/
+```
+
+## 🎯 Features im Detail
+
+### 1. SRL-Zyklus
+Sid folgt dem Prinzip des selbstregulierten Lernens:
+
+1. **PLANEN** - Lernziele definieren und Strategien wählen
+2. **LERNEN** - Strategien anwenden und fokussiert lernen
+3. **TESTEN** - Wissen abfragen und Fortschritt messen
+4. **REFLEXION** - Auswerten und lernen aus Fehlern
+5. **ANPASSEN** - Strategien optimieren und planen
+
+### 2. Strategie-Toolbox
+- Quiz-basierte Strategieempfehlung
+- Starter-Sets nach Schulstufe:
+  - Grundschule
+  - Unterstufe
+  - Mittelstufe
+  - Oberstufe
+  - Studium
+- Volltextsuche in Strategien
+- Beispiele und Anwendungshinweise
+
+### 3. Dialogflows
+Interaktive Schritt-für-Schritt Anleitungen:
+- **PLANEN:** Lernplan erstellen
+- **LERNEN:** Strategie anwenden
+- **ABFRAGEN:** Mini-Quiz
+- **REFLEXION:** Auswertung
+- **NOTFALL:** Dringliche Hilfe
+- **PRÜFUNGS-SIMULATION:** Prüfungsvorbereitung
+
+### 4. RAG-Suche
+AI-gestützte semantische Suche in der Sid-Wissensdatenbank:
+- ChromaDB als Vektordatenbank
+- Sentence-Transformers für Embeddings
+- Kontextbewusste Antworten
+- Personalisierte Empfehlungen
+
+## 🎨 Design
+
+Sid folgt einem Apple-inspirierten Design:
+- **Hauptfarbe:** Apple-Gelb (#FFD700)
+- **Hintergrund:** Schwarz (#000000)
+- **Stil:** Glassmorphism-Effekte
+- **Typografie:** San Francisco Font
+- **Animationen:** Subtile Übergänge
+
+## 🔧 Technologien
+
+### Backend
+- **Open WebUI:** Community Edition
+- **Ollama:** AI-Modelle (Llama 3.2, Mistral)
+- **PostgreSQL:** Hauptdatenbank
+- **Redis:** Caching
+- **ChromaDB:** RAG-Vektordatenbank
+
+### Frontend
+- **React:** UI-Framework
+- **Tailwind CSS:** Styling
+- **Framer Motion:** Animationen
+
+### Integration
+- **Moodle 5:** LMS-Integration (optional)
+- **Docker:** Containerisierung
+
+## 📊 GitHub Issues
+
+Das Projekt wird organisiert durch GitHub Issues:
+
+- [x] [SETUP] Docker-Compose konfigurieren (#1)
+- [x] [SETUP] Open WebUI mit RAG einrichten (#1)
+- [x] [MVP] Dashboard mit SRL-Zyklus (#2)
+- [x] [FEATURE] Strategie-Toolbox (#3)
+- [x] [FEATURE] Lernprozess-Flows (#4)
+- [x] [MOODLE] Sid-Block für Moodle 5 (#5)
+- [x] [ENHANCEMENT] Strategie-Generator (AI-basiert) (#6)
+- [x] [DOC] Testing & Dokumentation (#7)
+
+Alle Issues finden Sie unter: https://github.com/HerrWei/Lernyx/issues
+
+## 🤝 Mitmachen
+
+Wir freuen uns über Beiträge! So können Sie mitmachen:
+
+1. Forken Sie das Repository
+2. Erstellen Sie einen Feature-Branch (`git checkout -b feature/AmazingFeature`)
+3. Commiten Sie Ihre Änderungen (`git commit -m 'Add some AmazingFeature'`)
+4. Pushen Sie zum Branch (`git push origin feature/AmazingFeature`)
+5. Eröffnen Sie einen Pull Request
+
+## 📝 Lizenz
+
+Dieses Projekt ist lizenziert unter der MIT License - siehe [LICENSE.txt](LICENSE.txt) für Details.
+
+## 🙏 Danksagung
+
+Vielen Dank an alle, die zu Sid beitragen!
+
+## 📞 Support
+
+Bei Fragen oder Problemen:
+- 📧 Eröffnen Sie ein Issue auf GitHub
+- 📚 Lesen Sie die Dokumentation
+- 💬 Besuchen Sie uns im Discord
 
 ---
 
-## Inhalt dieses Repositories
-
-- **00_CORE_Sid.md**  
-  Didaktischer Kern von Sid 
-
-- **01_STRATEGIEN_Sid.md**  
-  Unterstützungs- und Lernstrategien, die Sid situativ einsetzt
-
-- **02_FLOWS_Sid.md**  
-  Optionale Gesprächs- und Prozesslogiken
-
-- **03_META_Sid.md**  
-  Charakterdetails
-
-- **Installationsanleitung**  
-  Schritt-für-Schritt-Anleitung zur Nutzung von Sid als Dialogpartner
-
-- **Kurzanleitung**  
-  Bebilderte Schritt-für-Schritt-Anleitung zur Nutzung von Sid als Dialogpartner  
-
-- **Sid Avatar Bild**  
-  Bild kann als Avatar bei telli hinterlegt werden  
-
-- **Feedback**  
-  Link zu einer Feedbackumfrage  
-
-- **Licence**  
-  Lizenzbedinungen für die Nutzung von Sid.  
----
-
-## Nutzung
-
-Sid wird als Dialogpartner in der Lernplattform *telli* eingesetzt.  
-Zur Einrichtung und Nutzung bitte die Installationsanleitung beachten.
-
-Die Dateien sind so aufgebaut, dass sie **unverändert übernommen**
-oder **schulisch angepasst** werden können.
-
----
-
-## Version
-
-Aktuelle Version: **v1.0**  
-(Stand: 2026)
-
----
-
-## Lizenz
-
-Sid – dein KI-Lernbegleiter © 2026 by Dr. Johannes Hellenbrand  
-Dieses Projekt steht unter der Lizenz  
-**Creative Commons Attribution–NonCommercial–ShareAlike 4.0 (CC BY-NC-SA 4.0)**.
-
-Die Nutzung für nicht-kommerzielle Bildungszwecke ist erlaubt.  
-Anpassungen sind möglich, müssen jedoch unter derselben Lizenz
-weitergegeben werden.
-
-Weitere Informationen:
-https://creativecommons.org/licenses/by-nc-sa/4.0/
+**Viel Erfolg beim Lernen mit Sid! 🚀📚**

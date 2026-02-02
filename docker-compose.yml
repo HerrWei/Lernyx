@@ -1,0 +1,124 @@
+version: '3.8'
+
+services:
+  # Open WebUI - Hauptanwendung
+  openwebui:
+    image: ghcr.io/open-webui/open-webui:main
+    container_name: sid-openwebui
+    ports:
+      - 8080:8080
+    environment:
+      - OLLAMA_BASE_URL=http://ollama:11434
+      - CHROMA_URL=http://chromadb:8000
+      - WEBUI_SECRET_KEY=your-secret-key-change-this
+      - DATABASE_URL=postgresql://sid:SidPassword123@postgres:5432/sid_db
+      - REDIS_URL=redis://redis:6379
+    volumes:
+      - ./data/openwebui:/app/backend/data
+    depends_on:
+      - postgres
+      - redis
+      - ollama
+      - chromadb
+    restart: unless-stopped
+    networks:
+      - sid-network
+
+  # PostgreSQL Datenbank
+  postgres:
+    image: postgres:15
+    container_name: sid-postgres
+    ports:
+      - 5432:5432
+    environment:
+      - POSTGRES_USER=sid
+      - POSTGRES_PASSWORD=SidPassword123
+      - POSTGRES_DB=sid_db
+    volumes:
+      - ./data/postgres:/var/lib/postgresql/data
+    restart: unless-stopped
+    networks:
+      - sid-network
+
+  # Redis Cache
+  redis:
+    image: redis:7-alpine
+    container_name: sid-redis
+    ports:
+      - 6379:6379
+    volumes:
+      - ./data/redis:/data
+    restart: unless-stopped
+    networks:
+      - sid-network
+
+  # Ollama für AI-Modelle
+  ollama:
+    image: ollama/ollama:latest
+    container_name: sid-ollama
+    ports:
+      - 11434:11434
+    volumes:
+      - ./data/ollama:/root/.ollama
+    environment:
+      - OLLAMA_ORIGINS=*
+    restart: unless-stopped
+    networks:
+      - sid-network
+    # Modelle werden nach dem Start geladen
+    command: >
+      sh -c "ollama serve & 
+             sleep 5 && 
+             ollama pull llama3.2:3b &&
+             ollama pull mistral:7b &&
+             wait"
+
+  # ChromaDB für RAG (Vektordatenbank)
+  chromadb:
+    image: chromadb/chroma:latest
+    container_name: sid-chromadb
+    ports:
+      - 8000:8000
+    volumes:
+      - ./data/chromadb:/chroma/chroma
+    environment:
+      - CHROMA_SERVER_AUTH_CREDENTIALS_FILE=/chroma/chroma_server_creds.txt
+      - ANONYMIZED_TELEMETRY=False
+    restart: unless-stopped
+    networks:
+      - sid-network
+
+  # Moodle 5 (optional)
+  moodle:
+    image: bitnami/moodle:latest
+    container_name: sid-moodle
+    ports:
+      - 8081:8080
+    environment:
+      - MOODLE_DATABASE_HOST=postgres
+      - MOODLE_DATABASE_USER=sid
+      - MOODLE_DATABASE_PASSWORD=SidPassword123
+      - MOODLE_DATABASE_NAME=moodle_db
+      - MOODLE_USERNAME=admin
+      - MOODLE_PASSWORD=MoodlePassword123
+    volumes:
+      - ./data/moodle:/bitnami/moodle
+    depends_on:
+      - postgres
+    restart: unless-stopped
+    networks:
+      - sid-network
+    profiles:
+      - moodle  # Nur mit 'docker-compose --profile moodle up' starten
+
+networks:
+  sid-network:
+    driver: bridge
+
+volumes:
+  postgres_data:
+  redis_data:
+  ollama_data:
+  chromadb_data:
+  openwebui_data:
+  moodle_data:

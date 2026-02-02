@@ -1,0 +1,63 @@
+# Sid Lernboard - Git Ignore
+
+# Umgebungsvariablen
+.env
+.env.local
+.env.*.local
+
+# Docker Daten
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Moodle
+moodledata/
+*.sql
+
+# Temporäre Dateien
+tmp/
+temp/
+*.tmp
+
+# Build-Dateien
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# RAG Daten
+rag_documents/chroma_data/
+rag_documents/embeddings/
