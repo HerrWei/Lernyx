@@ -8,19 +8,38 @@ services:
     ports:
       - 8080:8080
     environment:
+      # Ollama Verbindung (läuft auf dem Host)
       - OLLAMA_BASE_URL=http://host.docker.internal:11434
+      # ChromaDB Verbindung
       - CHROMA_URL=http://chromadb:8000
-      - WEBUI_SECRET_KEY=your-secret-key-change-this
-      - DATABASE_URL=postgresql://sid:SidPassword123@postgres:5432/sid_db
+      # Sicherheit - MUSS in .env geändert werden!
+      - WEBUI_SECRET_KEY=${WEBUI_SECRET_KEY:-change-this-to-secure-key}
+      # Datenbank
+      - DATABASE_URL=postgresql://${POSTGRES_USER:-sid}:${POSTGRES_PASSWORD:-SidPassword123}@postgres:5432/${POSTGRES_DB:-sid_db}
+      # Redis Cache
       - REDIS_URL=redis://redis:6379
+      # === RAG OPTIMIERUNGEN ===
+      - RAG_SYSTEM_CONTEXT=True
+      - CHUNK_SIZE=${RAG_CHUNK_SIZE:-1024}
+      - CHUNK_OVERLAP=${RAG_OVERLAP:-100}
+      - RAG_EMBEDDING_MODEL=${RAG_EMBEDDINGS_MODEL:-paraphrase-multilingual-MiniLM-L12-v2}
+      - RAG_TOP_K=${RAG_TOP_K:-10}
     volumes:
       - ./data/openwebui:/app/backend/data
-      - /var/run/docker.sock:/var/run/docker.sock
     depends_on:
-      - postgres
-      - redis
-      - chromadb
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_started
+      chromadb:
+        condition: service_healthy
     restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
     networks:
       - sid-network
 
@@ -31,12 +50,17 @@ services:
     ports:
       - 5432:5432
     environment:
-      - POSTGRES_USER=sid
-      - POSTGRES_PASSWORD=SidPassword123
-      - POSTGRES_DB=sid_db
+      - POSTGRES_USER=${POSTGRES_USER:-sid}
+      - POSTGRES_PASSWORD=${POSTGRES_PASSWORD:-SidPassword123}
+      - POSTGRES_DB=${POSTGRES_DB:-sid_db}
     volumes:
       - ./data/postgres:/var/lib/postgresql/data
     restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-sid} -d ${POSTGRES_DB:-sid_db}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
     networks:
       - sid-network
 
@@ -63,7 +87,13 @@ services:
       - ./data/chromadb:/chroma/chroma
     environment:
       - ANONYMIZED_TELEMETRY=False
+      - IS_PERSISTENT=TRUE
     restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/v1/heartbeat"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
     networks:
       - sid-network
 

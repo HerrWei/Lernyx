@@ -18,7 +18,12 @@ import json
 CHROMA_HOST = "localhost"  # Ändern zu "chromadb" wenn aus Docker-Container
 CHROMA_PORT = 8000
 COLLECTION_NAME = "sid_documents"
-MODEL_NAME = "paraphrase-multilingual-MiniLM-L12-v2"  # Gutes Modell für Deutsch
+
+# WICHTIG: Diese Werte müssen mit Open WebUI übereinstimmen!
+# Siehe Admin Panel → Einstellungen → Dokumente
+MODEL_NAME = "paraphrase-multilingual-MiniLM-L12-v2"  # Bestes Modell für Deutsch
+CHUNK_SIZE = 1024  # Optimiert für komplexe Inhalte
+CHUNK_OVERLAP = 100  # 10% Überlappung für Kontext
 
 # Dokumentdateien
 DOCUMENT_FILES = [
@@ -97,7 +102,7 @@ def read_markdown_file(filepath):
         print(f"✗ Fehler beim Lesen von {filepath}: {e}")
         return None
 
-def chunk_text(text, chunk_size=1000, overlap=200):
+def chunk_text(text, chunk_size=CHUNK_SIZE, overlap=CHUNK_OVERLAP):
     """Teilt Text in überlappende Chunks"""
     chunks = []
     start = 0
@@ -170,7 +175,7 @@ def main():
         content = read_markdown_file(filename)
         
         if content:
-            chunks = chunk_text(content, chunk_size=1000, overlap=200)
+            chunks = chunk_text(content, chunk_size=CHUNK_SIZE, overlap=CHUNK_OVERLAP)
             print(f"  → {len(chunks)} Chunks erstellt")
             
             for i, chunk in enumerate(chunks):
