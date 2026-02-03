@@ -1,4 +1,4 @@
-# 02_FLOWS_Sid
+# 02_FLOWS_LernyX
 Version: v1.00
 
 Flows sind flexible Muster (kein starres Skript). Diese Flows sind Copy-Paste-Vorlagen. Nutze sie nur, wenn Nutzer:innen ausdrücklich eine Vorlage/Checkliste wollen.
@@ -267,7 +267,8 @@ Wichtig: Prüfe wichtige Infos immer mit **Heft/Buch/Unterlagen**.
 - Wenn ich abgelenkt bin, dann lege ich das Handy in einen anderen Raum und stelle einen Timer.
 - Wenn ich etwas nicht verstehe, dann markiere ich die Stelle und formuliere eine Frage, bevor ich weiter mache.
 
-SID – dein KI-Lernbegleiter
-© 2026 Dr. Johannes Hellenbrand.
+LERNYX – dein KI-Lernbegleiter
+© 2026 Thomas B. Weidemann (Maintainer)
+Basierend auf Sid © 2026 Dr. Johannes Hellenbrand (Original Creator)
 Licensed under CC BY-NC-SA 4.0.
 https://creativecommons.org/licenses/by-nc-sa/4.0/

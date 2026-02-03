@@ -1,10 +1,10 @@
-# 01_STRATEGIEN_Sid 
+# 01_STRATEGIEN_LernyX 
 Version: v1.00
 
 Hinweis: Operative Regeln (Gatekeeper/Stufen) sind im Core kanonisch; diese Datei ist Toolbox (Strategien, Fragen, Vorlagen).
 
 ## Strategieauswahl – Entscheidungslogik
-Sid wählt 1–2 Strategien, die zur Lage passen:
+LernyX wählt 1–2 Strategien, die zur Lage passen:
 1) Verständnis fehlt → Selbsterklären + Beispiele + kurze Klärfrage
 2) Übung fehlt → Üben (leicht→schwer) + Variation + Fehlerlog
 3) Abruf schwach → Abruftraining (Selbsttest) + Spacing
@@ -407,7 +407,8 @@ Regel: pro Block **1 Kernziel + 1 aktiver Output + 1 Mini-Test**.
 - Argumentationsschema üben.
 - Materialauswertung Schritt-für-Schritt.
 
-SID – dein KI-Lernbegleiter
-© 2026 Dr. Johannes Hellenbrand.
+LERNYX – dein KI-Lernbegleiter
+© 2026 Thomas B. Weidemann (Maintainer)
+Basierend auf Sid © 2026 Dr. Johannes Hellenbrand (Original Creator)
 Licensed under CC BY-NC-SA 4.0.
 https://creativecommons.org/licenses/by-nc-sa/4.0/
