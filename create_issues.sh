@@ -1,11 +1,11 @@
 #!/bin/bash
 
-echo "🚀 Erstelle GitHub Issues für Sid Lernboard..."
+echo "🚀 Erstelle GitHub Issues für LernyX Lernboard..."
 
 # Issue 1: Docker Setup
 gh issue create --repo HerrWei/Lernyx --title "[SETUP] Docker-Compose konfigurieren" --body "
 ## Beschreibung
-Erstelle vollständiges Docker-Setup für Sid Lernboard auf macOS.
+Erstelle vollständiges Docker-Setup für LernyX Lernboard auf macOS.
 
 ## Anforderungen
 - Open WebUI Community Edition
@@ -40,7 +40,7 @@ Hoch
 # Issue 2: RAG Setup
 gh issue create --repo HerrWei/Lernyx --title "[SETUP] Open WebUI mit RAG einrichten" --body "
 ## Beschreibung
-Kon RAG (Retrieval-Augmented Generation) in Open WebUI mit Sid-Dokumenten.
+Kon RAG (Retrieval-Augmented Generation) in Open WebUI mit LernyX-Dokumenten.
 
 ## Anforderungen
 - ChromaDB als Vektordatenbank
@@ -53,7 +53,7 @@ Kon RAG (Retrieval-Augmented Generation) in Open WebUI mit Sid-Dokumenten.
 - AI-gestützte Strategieempfehlungen
 
 ## Acceptance Criteria
-- [x] Alle Sid-Dokumente in RAG geladen
+- [x] Alle LernyX-Dokumente in RAG geladen
 - [x] Embeddings generiert
 - [x] Suche funktioniert für Strategien
 - [x] Integration mit Open WebUI Chat
@@ -81,7 +81,7 @@ Erstelle Frontend Dashboard mit SRL-Prinzipien und Hauptaktionen.
   - ABFRAGEN
   - REFLEXION
   - NOTFALL
-- Sid Avatar und Begrüßung
+- LernyX-Avatar und Begrüßung
 
 ## Design
 - Schwarzer Hintergrund (#000000)
@@ -93,7 +93,7 @@ Erstelle Frontend Dashboard mit SRL-Prinzipien und Hauptaktionen.
 - [x] Dashboard mit React erstellt
 - [x] SRL-Zyklus sichtbar
 - [x] 5 Hauptaktionen als Cards
-- [x] Sid Avatar integriert
+- [x] LernyX-Avatar integriert
 - [x] Responsive Design
 
 ## Priorität
@@ -140,7 +140,7 @@ Mittel
 " --label "feature,strategy,medium"
 
 # Issue 5: Learning Flows
-gh issue create --repo HerrWei/Lernyx --title "[FEATURE] Lernpro- [x] Sid Avatar integriert
+gh issue create --repo HerrWei/Lernyx --title "[FEATURE] Lernpro- [x] LernyX-Avatar integriert
 - ibung
 Implementiere Dialogflows für Planen, Lernen, Abfragen und Reflexion.
 
@@ -174,13 +174,13 @@ Mittel
 " --label "feature,flows,medium"
 
 # Issue 6: Moodle Integrati- [x] RAG-Suche integriert
-- [x] UI ente "[MOODLE] Sid-Block für Moodle 5" --body "
+- [x] UI ente "[MOODLE] LernyX-Block für Moodle 5" --body "
 ## Beschreibung
-Erstelle Moodle 5 Plugin mit Sid-Block für Kursseiten.
+Erstelle Moodle 5 Plugin mit LernyX-Block für Kursseiten.
 
 ## Anforderungen
 - Block-Plugin für Moodle 5
-- Sid Board als Block in Kursseiten anzeigen
+- LernyX Board als Block in Kursseiten anzeigen
 - Progress-Tracking Sync
 - Multi-User Support für Schulklassen
 - Tutor-Zugriff auf SuS-Fortschritt

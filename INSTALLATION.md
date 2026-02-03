@@ -1,6 +1,6 @@
-# Sid Lernboard - Installationsanleitung für Open WebUI
+# LernyX Lernboard - Installationsanleitung für Open WebUI
 
-Diese Anleitung führt Sie durch die Installation und Einrichtung des Sid Lernboards mit Open WebUI auf macOS.
+Diese Anleitung führt Sie durch die Installation und Einrichtung des LernyX Lernboards mit Open WebUI auf macOS.
 
 ## 📋 Voraussetzungen
 
@@ -107,7 +107,7 @@ exit
    - Wählen Sie "Ollama" aus
    - URL: `http://ollama:11434`
 4. Testen Sie das Modell:
-   - Senden Sie eine Test-Nachricht: "Hallo Sid!"
+   - Senden Sie eine Test-Nachricht: "Hallo LernyX!"
 
 ### Schritt 6: RAG-Datenbank einrichten
 
@@ -117,7 +117,7 @@ Installieren Sie die notwendigen Python-Pakete:
 pip install chromadb sentence-transformers
 ```
 
-Importieren Sie alle Sid-Dokumente in die RAG-Datenbank:
+Importieren Sie alle LernyX-Dokumente (Dateien *_Sid.md) in die RAG-Datenbank:
 
 ```bash
 python3 rag_import.py
@@ -135,10 +135,10 @@ Suche nach einem spezifischen Begriff:
 python3 rag_import.py --search "Vokabeln lernen"
 ```
 
-### Schritt 7: Sid Lernboard in Open WebUI aktivieren
+### Schritt 7: LernyX Lernboard in Open WebUI aktivieren
 
 1. Gehen Sie in Open WebUI zu Settings → Documents
-2. Laden Sie die Sid-Dokumente hoch:
+2. Laden Sie die LernyX-Dokumente hoch:
    - `00_CORE_Sid.md`
    - `01_STRATEGIEN_Sid.md`
    - `02_FLOWS_Sid.md`
@@ -148,14 +148,14 @@ python3 rag_import.py --search "Vokabeln lernen"
 
 ### Schritt 8: Custom Frontend erstellen (Optional)
 
-Für das vollständige Sid-Design können Sie ein Custom Frontend erstellen:
+Für das vollständige LernyX-Design können Sie ein Custom Frontend erstellen:
 
 ```bash
 mkdir -p frontend/sid-board
 cd frontend/sid-board
 ```
 
-Erstellen Sie eine `index.html` mit dem Sid-Design (siehe Datei `SID_FRONTEND.md`).
+Erstellen Sie eine `index.html` mit dem LernyX-Design (siehe OPEN_WEBUI_IMPLEMENTIERUNG.md).
 
 ## 🧪 Testing
 
@@ -219,7 +219,7 @@ docker-compose up -d --build
 
 ## 🗑️ Deinstallation
 
-So entfernen Sie Sid Lernboard vollständig:
+So entfernen Sie LernyX Lernboard vollständig:
 
 ```bash
 # Container stoppen
@@ -304,7 +304,7 @@ docker exec -i sid-postgres psql -U sid sid_db < backup.sql
 
 ## 🎯 Nächste Schritte
 
-1. **Custom Frontend erstellen:** Implementieren Sie das Sid-Design mit React
+1. **Custom Frontend erstellen:** Implementieren Sie das LernyX-Design mit React
 2. **Moodle Integration:** Aktivieren Sie Moodle mit `docker-compose --profile moodle up`
 3. **Testing:** Führen Sie alle Tests durch
 4. **Dokumentation:** Lesen Sie die README.md für weitere Informationen
@@ -322,4 +322,4 @@ Siehe LICENSE.txt für Details.
 
 ---
 
-**Viel Erfolg mit Sid Lernboard! 🚀**
+**Viel Erfolg mit LernyX Lernboard! 🚀**

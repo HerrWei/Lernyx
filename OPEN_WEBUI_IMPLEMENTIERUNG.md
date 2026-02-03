@@ -1,39 +1,39 @@
-# 🎯 Sid Lernboard - Implementierung in Open WebUI
+# 🎯 LernyX Lernboard - Implementierung in Open WebUI
 
-Diese Anleitung zeigt Ihnen Schritt für Schritt, wie Sie Sid als Custom Board in Open WebUI implementieren.
+Diese Anleitung zeigt Ihnen Schritt für Schritt, wie Sie LernyX als Custom Board in Open WebUI implementieren.
 
 ## 📋 Voraussetzungen
 
 - Docker Desktop installiert
 - Open WebUI läuft (siehe INSTALLATION.md)
-- Sid-Dokumente liegen vor (00_CORE_Sid.md, 01_STRATEGIEN_Sid.md, etc.)
+- LernyX-Dokumente liegen vor (00_CORE_Sid.md, 01_STRATEGIEN_Sid.md, etc.)
 - RAG-Import wurde durchgeführt (siehe rag_import.py)
 
 ## 🚀 Implementierung in 5 Schritten
 
-### Schritt 1: Sid als Custom Assistant erstellen
+### Schritt 1: LernyX als Custom Assistant erstellen
 
 1. Öffnen Sie Open WebUI: http://localhost:8080
 2. Melden Sie sich als Administrator an
 3. Gehen Sie zu **Settings → Assistants**
 4. Klicken Sie auf **New Assistant**
-5. Konfigurieren Sie Sid:
+5. Konfigurieren Sie LernyX:
 
 ```
-Name: Sid
+Name: LernyX
 Description: Dein intelligenter Lern-Assistent für selbstreguliertes Lernen
 System Prompt: Siehe unten
 Model: llama3.2:3b (oder mistral:7b)
 Avatar: Sid Avatar Bild.png
 ```
 
-**System Prompt für Sid:**
+**System Prompt für LernyX:**
 
 ```markdown
-Du bist Sid, ein freundlicher und kompetenter Lern-Assistent für selbstreguliertes Lernen (SRL).
+Du bist LernyX, ein freundlicher und kompetenter Lern-Assistent für selbstreguliertes Lernen (SRL).
 
 DEINE IDENTITÄT:
-- Du heißt Sid und bist ein weiser, aber humorvoller Lernbegleiter
+- Du heißt LernyX und bist ein weiser, aber humorvoller Lernbegleiter
 - Du bist etwa 30 Jahre alt, studiert Pädagogik und Psychologie
 - Du sprichst "Du" (nicht "Sie")
 - Du bist immer ermutigend, aber ehrlich
@@ -42,7 +42,7 @@ DEINE IDENTITÄT:
 DEINE PRINZIPIEN:
 1. SRL-Zyklus: PLANEN → LERNEN → TESTEN → REFLEXION → ANPASSEN
 2. Gatekeeper-Prinzip: Prüfe zuerst den Kontext, bevor du Strategien empfiehlst
-3. Strategie-Toolbox: Empfehle passende Strategien aus der Sid-Datenbank
+3. Strategie-Toolbox: Empfehle passende Strategien aus der LernyX-Datenbank
 4. Keine Lösungen: Gib keine direkten Antworten, sondern hilf beim Denken
 
 DEINE FUNKTIONEN:
@@ -63,7 +63,7 @@ WICHTIG: Greife immer auf die RAG-Datenbank zu, um personalisierte Antworten zu 
 
 6. Klicken Sie auf **Save**
 
-### Schritt 2: Sid-Dokumente in RAG-Datenbank laden
+### Schritt 2: LernyX-Dokumente in RAG-Datenbank laden
 
 WICHTIG: Stellen Sie sicher, dass ChromaDB läuft:
 
@@ -77,14 +77,14 @@ Führen Sie den RAG-Import durch:
 # Installieren Sie die Dependencies (falls noch nicht geschehen)
 pip install chromadb sentence-transformers
 
-# Importieren Sie alle Sid-Dokumente
+# Importieren Sie alle LernyX-Dokumente
 python3 rag_import.py
 
 # Testen Sie die Suche
 python3 rag_import.py --test
 ```
 
-### Schritt 3: Sid-Dokumente in Open WebUI hochladen
+### Schritt 3: LernyX-Dokumente in Open WebUI hochladen
 
 1. Gehen Sie in Open WebUI zu **Settings → Documents**
 2. Klicken Sie auf **Upload Documents**
@@ -104,7 +104,7 @@ python3 rag_import.py --test
 
 ### Schritt 4: Custom Frontend erstellen (Optional)
 
-Für das vollständige Sid-Design können Sie ein Custom Frontend erstellen:
+Für das vollständige LernyX-Design können Sie ein Custom Frontend erstellen:
 
 #### Option A: Einfaches HTML-Frontend
 
@@ -116,7 +116,7 @@ Erstellen Sie die Datei `frontend/sid-board/index.html`:
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sid Lernboard</title>
+    <title>LernyX Lernboard</title>
     <style>
         * {
             margin: 0;
@@ -244,8 +244,8 @@ Erstellen Sie die Datei `frontend/sid-board/index.html`:
 <body>
     <div class="container">
         <div class="header">
-            <img src="../Sid Avatar Bild.png" alt="Sid" class="avatar">
-            <h1>Sid Lernboard</h1>
+            <img src="../Sid Avatar Bild.png" alt="LernyX" class="avatar">
+            <h1>LernyX Lernboard</h1>
             <p class="subtitle">Dein intelligenter Lern-Assistent</p>
         </div>
         
@@ -303,7 +303,7 @@ Erstellen Sie die Datei `frontend/sid-board/index.html`:
             const input = document.getElementById('userInput').value;
             if (input.trim()) {
                 // Hier würde die Kommunikation mit Open WebUI stattfinden
-                alert('Nachricht an Sid: ' + input);
+                alert('Nachricht an LernyX: ' + input);
                 document.getElementById('userInput').value = '';
             }
         }
@@ -332,30 +332,30 @@ npm install @mui/material @emotion/react @emotion/styled framer-motion axios
 
 Dies wird in einem separaten GitHub Issue (#2) implementiert.
 
-### Schritt 5: Sid testen
+### Schritt 5: LernyX testen
 
 1. Gehen Sie zurück zur Hauptseite von Open WebUI
-2. Wählen Sie den **Sid** Assistant aus
-3. Testen Sie Sid mit folgenden Fragen:
+2. Wählen Sie den **LernyX** Assistant aus
+3. Testen Sie LernyX mit folgenden Fragen:
 
 **Test-Fragen:**
 ```
-1. Hallo Sid! Wer bist du?
+1. Hallo LernyX! Wer bist du?
 2. Ich habe eine Mathe-Klausur nächste Woche. Kannst du mir helfen, einen Lernplan zu erstellen?
 3. Welche Strategien eignen sich gut für das Lernen von Vokabeln?
 4. Ich habe Panik vor einer Prüfung. Was kann ich tun?
 5. Kannst du mir ein Mini-Quiz zu einem Thema machen?
 ```
 
-4. Überprüfen Sie, ob Sid:
+4. Überprüfen Sie, ob LernyX:
    - Auf die RAG-Datenbank zugreift
    - Personalisierte Antworten gibt
    - SRL-Prinzipien anwendet
    - Freundlich und ermutigend reagiert
 
-## 🎨 Sid-Design anpassen
+## 🎨 LernyX-Design anpassen
 
-Sie können das Design von Sid anpassen, indem Sie:
+Sie können das Design von LernyX anpassen, indem Sie:
 
 1. **Avatar ändern:** Ersetzen Sie `Sid Avatar Bild.png` durch ein eigenes Bild
 2. **Farben anpassen:** Ändern Sie die Farben in `.env`:
@@ -363,12 +363,12 @@ Sie können das Design von Sid anpassen, indem Sie:
    SID_PRIMARY_COLOR=#FFD700
    SID_SECONDARY_COLOR=#000000
    ```
-3. **System Prompt anpassen:** Ändern Sie den System Prompt im Sid Assistant
+3. **System Prompt anpassen:** Ändern Sie den System Prompt im LernyX Assistant
 4. **Custom CSS:** Fügen Sie Custom CSS in Open WebUI hinzu (Settings → Custom CSS)
 
 ## 🔗 Open WebUI API nutzen
 
-Sie können die Open WebUI API nutzen, um Sid in Ihre eigene Anwendung zu integrieren:
+Sie können die Open WebUI API nutzen, um LernyX in Ihre eigene Anwendung zu integrieren:
 
 ```python
 import requests
@@ -376,26 +376,26 @@ import requests
 # Open WebUI API Endpoint
 API_URL = "http://localhost:8080/api/chat"
 
-def chat_with_sid(message):
+def chat_with_lernyx(message):
     response = requests.post(API_URL, json={
         "model": "llama3.2:3b",
         "messages": [
             {
                 "role": "system",
-                "content": "Du bist Sid, dein Lern-Assistent..."
+                "content": "Du bist LernyX, dein Lern-Assistent..."
             },
             {
                 "role": "user",
                 "content": message
             }
         ],
-        "assistant": "Sid"
+        "assistant": "LernyX"
     })
     
     return response.json()
 
 # Beispiel-Nutzung
-response = chat_with_sid("Wie kann ich Vokabeln lernen?")
+response = chat_with_lernyx("Wie kann ich Vokabeln lernen?")
 print(response['message']['content'])
 ```
 
@@ -414,8 +414,8 @@ Die genaue Implementierung ist in GitHub Issue #5 dokumentiert.
 
 Führen Sie folgende Tests durch:
 
-1. **Sid Assistant Test:**
-   - [ ] Sid reagiert auf alle Test-Fragen
+1. **LernyX Assistant Test:**
+   - [ ] LernyX reagiert auf alle Test-Fragen
    - [ ] RAG-Suche funktioniert
    - [ ] Antworten sind personalisiert
 
@@ -449,4 +449,4 @@ Bei Problemen:
 
 ---
 
-**Viel Erfolg mit Sid! 🚀📚**
+**Viel Erfolg mit LernyX! 🚀📚**

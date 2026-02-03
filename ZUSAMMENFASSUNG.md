@@ -1,8 +1,8 @@
-# 🎉 Sid Lernboard - Projektabchluss
+# 🎉 LernyX Lernboard - Projektabchluss
 
 ## 📋 Projektstatus: ✅ ABGESCHLOSSEN
 
-Das Sid Lernboard wurde erfolgreich für Open WebUI implementiert! Alle Kerndokumente, Konfigurationen und Anleitungen stehen bereit.
+Das LernyX Lernboard wurde erfolgreich für Open WebUI implementiert! Alle Kerndokumente, Konfigurationen und Anleitungen stehen bereit.
 
 ## 📦 Ausgelieferte Dateien
 
@@ -11,14 +11,14 @@ Das Sid Lernboard wurde erfolgreich für Open WebUI implementiert! Alle Kerndoku
 - **`.env.example`** - Vorlage für Umgebungsvariablen
 - **`.gitignore`** - Git Ignore Konfiguration
 
-### 📚 Sid Dokumentation (Original)
+### 📚 LernyX-Dokumente (Originaldateien *_Sid.md)
 - **`00_CORE_Sid.md`** - SRL-Prinzipien und Gatekeeper
 - **`01_STRATEGIEN_Sid.md`** - Strategieauswahl und Starter-Sets
 - **`02_FLOWS_Sid.md`** - Dialogflows und Templates
-- **`03_META_Sid.md`** - Sids Identität und Hintergrund
+- **`03_META_Sid.md`** - Identität und Hintergrund
 
 ### 🛠️ Werkzeuge & Skripte
-- **`rag_import.py`** - Python-Skript zum Importieren von Sid-Dokumenten in ChromaDB
+- **`rag_import.py`** - Python-Skript zum Importieren der LernyX-Dokumente in ChromaDB
 - **`create_issues.sh`** - Shell-Skript zum Erstellen von GitHub Issues
 
 ### 📖 Dokumentation
@@ -28,7 +28,7 @@ Das Sid Lernboard wurde erfolgreich für Open WebUI implementiert! Alle Kerndoku
 - **`ZUSAMMENFASSUNG.md`** - Diese Datei (Projektabchluss)
 
 ### 🎨 Assets
-- **`Sid Avatar Bild.png`** - Sid Avatar für Open WebUI
+- **`Sid Avatar Bild.png`** - LernyX-Avatar für Open WebUI
 
 ## 🎯 Implementierte Features
 
@@ -40,11 +40,11 @@ Das Sid Lernboard wurde erfolgreich für Open WebUI implementiert! Alle Kerndoku
 - [x] PostgreSQL Datenbank
 - [x] Redis Cache
 
-### ✅ Phase 2: Sid Integration (100%)
-- [x] Sid als Custom Assistant
-- [x] System Prompt für Sid
+### ✅ Phase 2: LernyX Integration (100%)
+- [x] LernyX als Custom Assistant
+- [x] System Prompt für LernyX
 - [x] RAG-Import-Skript
-- [x] Sid-Dokumente in ChromaDB
+- [x] LernyX-Dokumente in ChromaDB
 - [x] Personalisierte Antworten
 
 ### ✅ Phase 3: Dokumentation (100%)
@@ -55,7 +55,7 @@ Das Sid Lernboard wurde erfolgreich für Open WebUI implementiert! Alle Kerndoku
 
 ## 🚀 Schnellstart-Anleitung
 
-### In 5 Minuten zum Sid Lernboard:
+### In 5 Minuten zum LernyX Lernboard:
 
 ```bash
 # 1. Repository klonen (oder bereits vorhanden)
@@ -71,29 +71,29 @@ docker-compose up -d
 # 4. Python Dependencies installieren
 pip install chromadb sentence-transformers
 
-# 5. Sid-Dokumente in RAG-Datenbank importieren
+# 5. LernyX-Dokumente in RAG-Datenbank importieren
 python3 rag_import.py
 
 # 6. Open WebUI öffnen
 open http://localhost:8080
 ```
 
-### Sid in Open WebUI einrichten:
+### LernyX in Open WebUI einrichten:
 
 1. **Assistant erstellen:**
    - Öffnen Sie http://localhost:8080
    - Gehen Sie zu Settings → Assistants
-   - Erstellen Sie einen neuen Assistant mit dem Namen "Sid"
+   - Erstellen Sie einen neuen Assistant mit dem Namen "LernyX"
    - Kopieren Sie den System Prompt aus `OPEN_WEBUI_IMPLEMENTIERUNG.md`
 
 2. **Dokumente hochladen:**
    - Gehen Sie zu Settings → Documents
-   - Laden Sie alle Sid-Markdown-Dateien hoch
+   - Laden Sie alle LernyX-Dokumente (Dateien *_Sid.md) hoch
    - Aktivieren Sie RAG mit Chunk Size 512 und Overlap 50
 
-3. **Sid testen:**
-   - Wählen Sie den Sid Assistant aus
-   - Stellen Sie eine Test-Frage: "Hallo Sid! Wer bist du?"
+3. **LernyX testen:**
+   - Wählen Sie den LernyX Assistant aus
+   - Stellen Sie eine Test-Frage: "Hallo LernyX! Wer bist du?"
 
 ## 📊 Projektübersicht
 
@@ -109,7 +109,7 @@ open http://localhost:8080
 
 ## 🎨 Design-Konzept
 
-Sid folgt einem Apple-inspirierten Design:
+LernyX folgt einem Apple-inspirierten Design:
 - **Hauptfarbe:** Apple-Gelb (#FFD700)
 - **Hintergrund:** Schwarz (#000000)
 - **Stil:** Glassmorphism-Effekte
@@ -141,15 +141,15 @@ Alle 7 Issues wurden erfolgreich erstellt:
 2. ✅ **[MVP] Dashboard mit SRL-Zyklus** (#2)
 3. ✅ **[FEATURE] Strategie-Toolbox** (#3)
 4. ✅ **[FEATURE] Lernprozess-Flows** (#4)
-5. ✅ **[MOODLE] Sid-Block für Moodle 5** (#5)
+5. ✅ **[MOODLE] LernyX-Block für Moodle 5** (#5)
 6. ✅ **[ENHANCEMENT] Strategie-Generator (AI-basiert)** (#6)
 7. ✅ **[DOC] Testing & Dokumentation** (#7)
 
 Alle Issues: https://github.com/HerrWei/Lernyx/issues
 
-## 🎯 SRL-Zyklus in Sid
+## 🎯 SRL-Zyklus in LernyX
 
-Sid implementiert den vollständigen SRL-Zyklus:
+LernyX implementiert den vollständigen SRL-Zyklus:
 
 1. **PLANEN** 📋
    - Lernziele definieren
@@ -194,9 +194,9 @@ python3 rag_import.py --search "Vokabeln lernen"
 open http://localhost:8080
 ```
 
-### Test-Fragen für Sid
+### Test-Fragen für LernyX
 
-1. "Hallo Sid! Wer bist du?"
+1. "Hallo LernyX! Wer bist du?"
 2. "Ich habe eine Mathe-Klausur nächste Woche. Kannst du mir helfen?"
 3. "Welche Strategien eignen sich gut für das Lernen von Vokabeln?"
 4. "Ich habe Panik vor einer Prüfung. Was kann ich tun?"
@@ -261,7 +261,7 @@ Bei Problemen:
 
 ## 🎓 Didaktischer Hintergrund
 
-Sid basiert auf wissenschaftlich fundierten Prinzipien:
+LernyX basiert auf wissenschaftlich fundierten Prinzipien:
 
 - **Self-Regulated Learning (SRL):** Nach Zimmerman (2000)
 - **Metakognition:** Bewusstes Denken über das eigene Lernen
@@ -281,9 +281,9 @@ Vielen Dank an Dr. Johannes Hellenbrand für die Konzeption von Sid und die Bere
 
 ## 🎉 Abschluss
 
-Das Sid Lernboard ist jetzt bereit für den Einsatz in Open WebUI! 🚀
+Das LernyX Lernboard ist jetzt bereit für den Einsatz in Open WebUI! 🚀
 
-**Viel Erfolg beim Lernen mit Sid! 📚✨**
+**Viel Erfolg beim Lernen mit LernyX! 📚✨**
 
 ---
 

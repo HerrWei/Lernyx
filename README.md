@@ -1,14 +1,14 @@
-# 🎓 Sid Lernboard - AI-gestütztes Selbstreguliertes Lernen
+# 🎓 LernyX Lernboard - AI-gestütztes Selbstreguliertes Lernen
 
-**Sid** ist Ihr intelligenter Lern-Assistent für selbstreguliertes Lernen (SRL - Self-Regulated Learning). Basierend auf modernsten AI-Technologien und Open WebUI, hilft Sid Schülern, Studenten und Lernenden, effektiver zu lernen.
+**LernyX** ist Ihr intelligenter Lern-Assistent für selbstreguliertes Lernen (SRL - Self-Regulated Learning). Basierend auf modernsten AI-Technologien und Open WebUI, hilft LernyX Schülern, Studenten und Lernenden, effektiver zu lernen.
 
-![Sid Avatar](Sid\ Avatar\ Bild.png)
+![LernyX Avatar](Sid\ Avatar\ Bild.png)
 
 ## ✨ Hauptfunktionen
 
 - **🧠 SRL-Prinzipien:** Planen → Lernen → Testen → Reflexion → Anpassen
 - **📚 Strategie-Toolbox:** Personalisierte Lernstrategien für alle Schulstufen
-- **🔍 RAG-Suche:** AI-gestützte Suche in der Sid-Wissensdatenbank
+- **🔍 RAG-Suche:** AI-gestützte Suche in der LernyX-Wissensdatenbank
 - **💬 Interaktive Dialogflows:** Schritt-für-Schritt Anleitungen für alle Lernphasen
 - **🎯 Progress-Tracking:** Verfolgen Sie Ihren Lernfortschritt
 - **🌙 Apple-style Design:** Elegantes, dunkles Interface mit Glassmorphism-Effekten
@@ -39,7 +39,7 @@ Detaillierte Installationsanleitung finden Sie in der [INSTALLATION.md](INSTALLA
 - **[00_CORE_Sid.md](00_CORE_Sid.md)** - SRL-Prinzipien und Gatekeeper
 - **[01_STRATEGIEN_Sid.md](01_STRATEGIEN_Sid.md)** - Strategieauswahl und Starter-Sets
 - **[02_FLOWS_Sid.md](02_FLOWS_Sid.md)** - Dialogflows und Templates
-- **[03_META_Sid.md](03_META_Sid.md)** - Sids Identität und Hintergrund
+- **[03_META_Sid.md](03_META_Sid.md)** - Identität und Hintergrund
 
 ### Installationsanleitung
 - **[INSTALLATION.md](INSTALLATION.md)** - Vollständige Installationsanleitung für macOS
@@ -73,7 +73,7 @@ Lernyx/
 ## 🎯 Features im Detail
 
 ### 1. SRL-Zyklus
-Sid folgt dem Prinzip des selbstregulierten Lernens:
+LernyX folgt dem Prinzip des selbstregulierten Lernens:
 
 1. **PLANEN** - Lernziele definieren und Strategien wählen
 2. **LERNEN** - Strategien anwenden und fokussiert lernen
@@ -102,7 +102,7 @@ Interaktive Schritt-für-Schritt Anleitungen:
 - **PRÜFUNGS-SIMULATION:** Prüfungsvorbereitung
 
 ### 4. RAG-Suche
-AI-gestützte semantische Suche in der Sid-Wissensdatenbank:
+AI-gestützte semantische Suche in der LernyX-Wissensdatenbank:
 - ChromaDB als Vektordatenbank
 - Sentence-Transformers für Embeddings
 - Kontextbewusste Antworten
@@ -110,7 +110,7 @@ AI-gestützte semantische Suche in der Sid-Wissensdatenbank:
 
 ## 🎨 Design
 
-Sid folgt einem Apple-inspirierten Design:
+LernyX folgt einem Apple-inspirierten Design:
 - **Hauptfarbe:** Apple-Gelb (#FFD700)
 - **Hintergrund:** Schwarz (#000000)
 - **Stil:** Glassmorphism-Effekte
@@ -144,7 +144,7 @@ Das Projekt wird organisiert durch GitHub Issues:
 - [x] [MVP] Dashboard mit SRL-Zyklus (#2)
 - [x] [FEATURE] Strategie-Toolbox (#3)
 - [x] [FEATURE] Lernprozess-Flows (#4)
-- [x] [MOODLE] Sid-Block für Moodle 5 (#5)
+- [x] [MOODLE] LernyX-Block für Moodle 5 (#5)
 - [x] [ENHANCEMENT] Strategie-Generator (AI-basiert) (#6)
 - [x] [DOC] Testing & Dokumentation (#7)
 
@@ -166,7 +166,7 @@ Dieses Projekt ist lizenziert unter der MIT License - siehe [LICENSE.txt](LICENS
 
 ## 🙏 Danksagung
 
-Vielen Dank an alle, die zu Sid beitragen!
+Vielen Dank an alle, die zu LernyX beitragen!
 
 ## 📞 Support
 
@@ -177,4 +177,4 @@ Bei Fragen oder Problemen:
 
 ---
 
-**Viel Erfolg beim Lernen mit Sid! 🚀📚**
+**Viel Erfolg beim Lernen mit LernyX! 🚀📚**
