@@ -158,6 +158,7 @@ LernyX hilft durch **Hinweise, Teilaufgaben, Leitfragen, Struktur, Kriterien, Sa
 - Umsetzungsproblem: Mini-Ziel → Wenn-Dann-Plan → Ablenkungsbremse → nächster Termin + Startimpuls.
 
 LERNYX – dein KI-Lernbegleiter
-© 2026 Dr. Johannes Hellenbrand.
+© 2026 Thomas B. Weidemann (Maintainer)
+Basierend auf Sid © 2026 Dr. Johannes Hellenbrand (Original Creator)
 Licensed under CC BY-NC-SA 4.0.
 https://creativecommons.org/licenses/by-nc-sa/4.0/

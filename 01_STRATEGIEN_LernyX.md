@@ -408,6 +408,7 @@ Regel: pro Block **1 Kernziel + 1 aktiver Output + 1 Mini-Test**.
 - Materialauswertung Schritt-für-Schritt.
 
 LERNYX – dein KI-Lernbegleiter
-© 2026 Dr. Johannes Hellenbrand.
+© 2026 Thomas B. Weidemann (Maintainer)
+Basierend auf Sid © 2026 Dr. Johannes Hellenbrand (Original Creator)
 Licensed under CC BY-NC-SA 4.0.
 https://creativecommons.org/licenses/by-nc-sa/4.0/

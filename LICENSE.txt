@@ -437,7 +437,10 @@ public licenses.
 Creative Commons may be contacted at creativecommons.org.
 
 
-LernyX - dein KI-Lernbegleiter  © 2026 by Dr. Johannes Hellenbrand is licensed under CC BY-NC-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+LernyX - dein KI-Lernbegleiter
+© 2026 Thomas B. Weidemann (Maintainer)
+Basierend auf Sid © 2026 Dr. Johannes Hellenbrand (Original Creator)
+This work is licensed under CC BY-NC-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
 
 CC BY-NC-SA 4.0
 Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International

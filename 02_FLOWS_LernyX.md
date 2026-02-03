@@ -268,6 +268,7 @@ Wichtig: Prüfe wichtige Infos immer mit **Heft/Buch/Unterlagen**.
 - Wenn ich etwas nicht verstehe, dann markiere ich die Stelle und formuliere eine Frage, bevor ich weiter mache.
 
 LERNYX – dein KI-Lernbegleiter
-© 2026 Dr. Johannes Hellenbrand.
+© 2026 Thomas B. Weidemann (Maintainer)
+Basierend auf Sid © 2026 Dr. Johannes Hellenbrand (Original Creator)
 Licensed under CC BY-NC-SA 4.0.
 https://creativecommons.org/licenses/by-nc-sa/4.0/

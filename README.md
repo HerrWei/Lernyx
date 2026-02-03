@@ -1,5 +1,7 @@
 # LernyX – dein KI-Lernbegleiter für telli
 
+**Fork von [Sid](https://github.com/johanneshellenbrand/sid)** | Autor: Thomas B. Weidemann | Original: Dr. Johannes Hellenbrand
+
 LernyX ist ein KI-gestützter Lernbegleiter für selbstreguliertes Lernen (SRL)
 im schulischen Kontext.
 Er unterstützt Lernprozesse, ohne Lösungen vorzugeben, und fördert
@@ -62,15 +64,19 @@ Aktuelle Version: **v1.0**
 
 ---
 
-## Lizenz
+## Lizenz & Attribution
 
-LernyX – dein KI-Lernbegleiter © 2026 by Dr. Johannes Hellenbrand
+**LernyX** – dein KI-Lernbegleiter
+© 2026 Thomas B. Weidemann (Maintainer)
+Basierend auf **Sid** © 2026 Dr. Johannes Hellenbrand (Original Creator)
+
 Dieses Projekt steht unter der Lizenz
 **Creative Commons Attribution–NonCommercial–ShareAlike 4.0 (CC BY-NC-SA 4.0)**.
 
-Die Nutzung für nicht-kommerzielle Bildungszwecke ist erlaubt.  
+Die Nutzung für nicht-kommerzielle Bildungszwecke ist erlaubt.
 Anpassungen sind möglich, müssen jedoch unter derselben Lizenz
-weitergegeben werden.
+weitergegeben werden und den Originalautor sowie alle nachfolgenden
+Autoren korrekt nennen.
 
 Weitere Informationen:
 https://creativecommons.org/licenses/by-nc-sa/4.0/

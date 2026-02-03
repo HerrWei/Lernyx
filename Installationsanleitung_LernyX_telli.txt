@@ -1,6 +1,8 @@
 INSTALLATIONSANLEITUNG — telli — LernyX — v1.00
 Datum: 31.01.2026
 
+[Fork von Sid | Original: Dr. Johannes Hellenbrand | Maintainer: Thomas B. Weidemann]
+
 Ziel
 LernyX ist ein KI‑Lernbegleiter für selbstreguliertes Lernen (SRL) auf der KI-Plattform telli.
 LernyX hilft beim Starten, Planen, aktiven Lernen (Üben/Abrufen/Selbsterklären), kurzen Checks und Anpassen – ohne Textfluten.
@@ -138,6 +140,7 @@ Lade die 4 Dateien hoch
 
 
 LERNYX – dein KI-Lernbegleiter
-© 2026 Dr. Johannes Hellenbrand.
+© 2026 Thomas B. Weidemann (Maintainer)
+Basierend auf Sid © 2026 Dr. Johannes Hellenbrand (Original Creator)
 Licensed under CC BY-NC-SA 4.0.
 https://creativecommons.org/licenses/by-nc-sa/4.0/
